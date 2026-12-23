@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**balakishoresujainmulk-sketch/balakishoresujainmulk-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Bala Kishore 👋
 
-Here are some ideas to get you started:
+### ECE Student | VLSI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech Electronics and Communication Engineering
+- 💻 Interested in VLSI Design and Verification
+- 🔧 Learning Verilog and SystemVerilog
+- 🐍 Learning Python and Java
+- 🚀 Interested in building innovative projects
+
+### Technical Interests
+- Digital Electronics
+- RTL Design
+- Design Verification
+- Embedded Systems
+
+### Current Goal
+To become a skilled VLSI Design Verification Engineer.
